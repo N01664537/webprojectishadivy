@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant List</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Restaurant List</h1>
+        <a href="/restaurants/form">Back to Search</a>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Borough</th>
+                    <th>Cuisine</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each restaurants}}
+                <tr>
+                    <td>{{this.name}}</td>
+                    <td>{{this.borough}}</td>
+                    <td>{{this.cuisine}}</td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

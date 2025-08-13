@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Search</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Search Restaurants</h1>
+        <form action="/restaurants/form" method="POST">
+            <label for="page">Page:</label>
+            <input type="number" name="page" id="page" value="1" min="1" required><br>
+
+            <label for="perPage">Per Page:</label>
+            <input type="number" name="perPage" id="perPage" value="5" min="1" required><br>
+
+            <label for="borough">Borough:</label>
+            <input type="text" name="borough" id="borough" placeholder="Optional"><br>
+
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>
